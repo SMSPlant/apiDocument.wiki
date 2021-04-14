@@ -35,12 +35,12 @@
             {
                 "gmt_create": "2019-05-28 20:05:32",
                 "file_name": "录音 (1).mp3",
-                "url": "https://nxcloudhk.oss-cn-hongkong.aliyuncs.com/voice_group/1559045130474.mp3"
+                "url": "https://wftqmhk.oss-cn-hongkong.aliyuncs.com/voice_group/1559045130474.mp3"
             },
             {
                 "gmt_create": "2019-05-28 20:04:32",
                 "file_name": "录音 (2).mp3",
-                "url": "https://nxcloudhk.oss-cn-hongkong.aliyuncs.com/voice_group/1559045070373.mp3"
+                "url": "https://wftqmhk.oss-cn-hongkong.aliyuncs.com/voice_group/1559045070373.mp3"
             }
         ]
     }
